@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金牛座 ♉ 12月感情運勢・盧恩×紫微占卜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F5F5EC;
+    --rose:#A0505A;
+    --rose-lt:#C58A90;
+    --plum:#4A7660;
+    --plum-lt:#6C9882;
+    --gold:#C2A46A;
+    --gold-lt:#DCC896;
+    --mist:#A8A0B4;
+    --ink:#1A1A16;
+    --ink-dim:#46433C;
+    --card-bg:rgba(253,249,250,0.97);
+    --card-border:rgba(160,80,90,0.17);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(ellipse 800px 500px at 0% 0%,rgba(160,80,90,0.1),transparent 55%),
+      radial-gradient(ellipse 600px 600px at 100% 30%,rgba(74,118,96,0.09),transparent 55%),
+      radial-gradient(ellipse 500px 400px at 45% 100%,rgba(194,164,106,0.08),transparent 55%),
+      var(--bg);
+    color:var(--ink);font-family:'Noto Sans TC',sans-serif;line-height:2;overflow-x:hidden;
+  }
+  .container{max-width:760px;margin:0 auto;padding:0 28px;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+  .reveal{animation:fadeUp .9s cubic-bezier(.2,.7,.3,1) both;animation-play-state:paused;}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .floaty{position:fixed;pointer-events:none;z-index:0;opacity:0.09;animation:float var(--d) ease-in-out infinite;}
+  .glow{position:fixed;top:-5%;right:-5%;width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle,rgba(160,80,90,0.09),transparent 70%);pointer-events:none;z-index:0;}
+
+  header.hero{position:relative;text-align:center;padding:90px 24px 76px;overflow:hidden;}
+  .hero-deco{position:absolute;top:50%;left:50%;transform:translate(-50%,-54%);width:500px;height:500px;opacity:0.08;z-index:0;}
+  .hero-content{position:relative;z-index:1;}
+  .month-badge{display:inline-block;background:rgba(160,80,90,0.12);border:1px solid rgba(160,80,90,0.28);border-radius:999px;padding:5px 18px;font-size:12.5px;font-weight:700;letter-spacing:0.2em;color:var(--rose);margin-bottom:16px;}
+  .eyebrow{font-size:12.5px;letter-spacing:0.44em;color:var(--plum);font-weight:700;margin-bottom:18px;text-transform:uppercase;}
+  .hero h1{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(38px,7.5vw,62px);line-height:1.2;
+    background:linear-gradient(135deg,var(--rose) 0%,var(--plum-lt) 50%,var(--gold) 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:10px;}
+  .hero .sub{font-family:'Noto Serif TC',serif;font-size:clamp(17px,3vw,22px);color:var(--ink-dim);margin-bottom:26px;}
+  .hero p.lede{max-width:520px;margin:0 auto;font-size:15.5px;color:var(--ink-dim);line-height:2.1;}
+  .rose-line{width:90px;height:1.5px;margin:26px auto;background:linear-gradient(90deg,transparent,var(--rose),var(--gold-lt),transparent);border-radius:2px;}
+  .scroll-hint{font-size:12px;letter-spacing:0.28em;color:var(--rose);opacity:0.65;margin-top:8px;}
+  .scroll-hint svg{display:block;margin:7px auto 0;animation:bob 2s ease-in-out infinite;}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+  section{position:relative;padding:52px 0;z-index:1;}
+  .section-title{font-family:'Noto Serif TC',serif;font-weight:700;font-size:clamp(20px,3.6vw,26px);text-align:center;margin-bottom:10px;color:var(--ink);}
+  .section-sub{text-align:center;color:var(--ink-dim);font-size:14px;max-width:460px;margin:0 auto 38px;}
+  .divider{width:50px;height:1.5px;margin:0 auto 38px;background:linear-gradient(90deg,transparent,var(--rose),transparent);}
+
+  .core-banner{background:linear-gradient(135deg,rgba(160,80,90,0.1),rgba(74,118,96,0.07));border-radius:24px;padding:34px 32px;text-align:center;border:1px solid rgba(160,80,90,0.2);box-shadow:0 8px 26px -14px rgba(160,80,90,0.14);}
+  .core-banner .b-icon{font-size:34px;display:block;margin-bottom:12px;}
+  .core-banner h3{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--rose);margin-bottom:12px;}
+  .core-banner p{color:var(--ink-dim);font-size:15px;max-width:480px;margin:0 auto;}
+
+  .think-banner{background:linear-gradient(135deg,rgba(74,118,96,0.11),rgba(194,164,106,0.09));border-radius:24px;padding:34px 32px;text-align:center;border:1.5px solid rgba(74,118,96,0.26);box-shadow:0 8px 26px -14px rgba(74,118,96,0.16);}
+  .think-banner .tb-icon{font-size:36px;display:block;margin-bottom:12px;}
+  .think-banner h3{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--plum);margin-bottom:12px;}
+  .think-banner p{color:var(--ink-dim);font-size:15px;max-width:480px;margin:0 auto 14px;}
+  .think-note{display:inline-block;background:rgba(74,118,96,0.1);border:1px solid rgba(74,118,96,0.26);border-radius:11px;padding:8px 18px;font-size:13.5px;font-weight:700;color:var(--plum);}
+
+  .card-grid{display:flex;flex-direction:column;gap:20px;}
+  .oracle-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:26px 24px;box-shadow:0 8px 28px -16px rgba(160,80,90,0.12);transition:transform .3s;position:relative;}
+  .oracle-card:hover{transform:translateY(-3px);}
+  .card-top{display:flex;align-items:center;gap:14px;margin-bottom:12px;}
+  .card-glyph{width:48px;height:48px;min-width:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif TC',serif;font-size:20px;font-weight:700;}
+  .g-rose{background:linear-gradient(135deg,var(--rose-lt),var(--rose));color:white;}
+  .g-plum{background:linear-gradient(135deg,var(--plum-lt),var(--plum));color:white;}
+  .card-name{font-family:'Noto Serif TC',serif;font-weight:700;font-size:17px;color:var(--ink);}
+  .card-tag{display:inline-block;margin-top:3px;font-size:11px;padding:2px 9px;border-radius:999px;font-weight:700;background:rgba(160,80,90,0.12);color:#4A1828;}
+  .card-body{color:var(--ink-dim);font-size:14.5px;}
+  .card-fade::after{content:"";position:absolute;bottom:0;left:0;right:0;height:56px;background:linear-gradient(transparent,var(--card-bg));border-radius:0 0 20px 20px;pointer-events:none;}
+
+  .ziwei-box{background:linear-gradient(135deg,rgba(168,160,180,0.12),rgba(160,80,90,0.07));border-radius:24px;padding:36px 32px;border:1px solid rgba(168,160,180,0.24);box-shadow:0 8px 26px -14px rgba(168,160,180,0.16);}
+  .ziwei-header{text-align:center;margin-bottom:20px;}
+  .ziwei-badge{display:inline-block;background:rgba(168,160,180,0.16);border:1px solid rgba(168,160,180,0.3);border-radius:999px;padding:4px 14px;font-size:11.5px;font-weight:700;color:var(--plum-lt);margin-bottom:9px;}
+  .ziwei-header h3{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--plum);}
+  .ziwei-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:18px;}
+  .ziwei-card{background:white;border:1px solid rgba(168,160,180,0.2);border-radius:13px;padding:17px 15px;}
+  .zc-star{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:900;background:linear-gradient(135deg,var(--rose),var(--plum));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;margin-bottom:6px;}
+  .ziwei-card h4{font-family:'Noto Serif TC',serif;font-size:14px;color:var(--ink);margin-bottom:6px;}
+  .ziwei-card p{font-size:12.5px;color:var(--ink-dim);line-height:1.82;}
+  .ziwei-combo{background:rgba(253,249,250,0.9);border:1px solid rgba(160,80,90,0.13);border-radius:12px;padding:15px 17px;font-size:14px;color:var(--ink-dim);line-height:1.85;}
+  .ziwei-combo strong{color:var(--rose);}
+
+  .hook-box{background:linear-gradient(135deg,rgba(160,80,90,0.09),rgba(74,118,96,0.06));border-radius:24px;padding:36px 32px;border:1px solid rgba(160,80,90,0.18);box-shadow:0 8px 26px -14px rgba(160,80,90,0.12);}
+  .hook-box h3{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--rose);margin-bottom:16px;text-align:center;}
+  .hook-list{display:flex;flex-direction:column;gap:13px;}
+  .hook-item{background:white;border:1px solid rgba(160,80,90,0.13);border-radius:13px;padding:16px 18px;box-shadow:0 3px 10px -5px rgba(160,80,90,0.08);}
+  .hook-item .hq{font-family:'Noto Serif TC',serif;font-size:15px;color:var(--rose);font-weight:700;margin-bottom:8px;line-height:1.6;}
+  .hook-item .ha{font-size:13.5px;color:var(--ink-dim);line-height:1.85;}
+  .hook-item-last{position:relative;overflow:hidden;max-height:92px;}
+  .hook-item-last::after{content:"";position:absolute;bottom:0;left:0;right:0;height:50px;background:linear-gradient(transparent,white);pointer-events:none;}
+  .hook-cta{text-align:center;margin-top:18px;}
+  .hook-cta-note{font-size:13px;color:var(--ink-dim);margin-bottom:12px;}
+
+  .situation-list{display:flex;flex-direction:column;gap:24px;}
+  .situation{background:var(--card-bg);border-radius:20px;padding:28px 24px;border:1px solid var(--card-border);border-left:4px solid var(--rose);box-shadow:0 6px 22px -12px rgba(160,80,90,0.11);position:relative;}
+  .s2{border-left-color:var(--plum);}
+  .s3{border-left-color:var(--gold);}
+  .sit-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:0.08em;padding:2px 12px;border-radius:999px;margin-bottom:10px;}
+  .s1 .sit-tag{background:rgba(160,80,90,0.12);color:#4A1828;}
+  .s2 .sit-tag{background:rgba(74,118,96,0.12);color:#2E1A30;}
+  .s3 .sit-tag{background:rgba(194,164,106,0.2);color:#4A3A20;}
+  .situation h3{font-family:'Noto Serif TC',serif;font-weight:700;font-size:17px;margin-bottom:10px;color:var(--ink);}
+  .situation p{color:var(--ink-dim);font-size:14px;}
+  .rose-tag{display:inline-block;background:rgba(160,80,90,0.07);border-left:3px solid var(--rose);border-radius:0 8px 8px 0;padding:9px 14px;margin:10px 0;font-size:13px;color:var(--ink-dim);font-style:italic;width:100%;}
+  .situation-fade::after{content:"想知道後來怎麼了？";position:absolute;bottom:10px;right:18px;font-size:12px;color:var(--rose);font-weight:700;opacity:0.7;}
+
+  .compat-section{margin-bottom:26px;}
+  .compat-title{font-family:'Noto Serif TC',serif;font-size:16.5px;margin-bottom:13px;display:flex;align-items:center;gap:8px;}
+  .compat-title.good{color:#4A1828;}
+  .compat-title.warn{color:#2E1A30;}
+  .compat-grid{display:flex;flex-direction:column;gap:11px;}
+  .compat-row{background:var(--card-bg);border:1px solid var(--card-border);border-radius:16px;padding:16px 18px;display:flex;gap:13px;align-items:center;box-shadow:0 3px 10px -5px rgba(160,80,90,0.08);}
+  .compat-rank{width:28px;height:28px;min-width:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:white;}
+  .rank-good{background:linear-gradient(135deg,#A0505A,#884858);}
+  .rank-warn{background:linear-gradient(135deg,#7E6480,#5A4260);}
+  .compat-sign{width:40px;height:40px;min-width:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:white;}
+  .sign-good{background:linear-gradient(135deg,#C48090,#A06070);}
+  .sign-warn{background:linear-gradient(135deg,#9880A0,#78608A);}
+  .compat-info h4{font-family:'Noto Serif TC',serif;font-size:14.5px;color:var(--ink);margin-bottom:2px;}
+  .compat-info p{color:var(--ink-dim);font-size:12.5px;line-height:1.8;}
+
+  .quote-box{background:var(--card-bg);border-radius:20px;padding:38px 32px;text-align:center;border:1px solid var(--card-border);box-shadow:0 7px 24px -13px rgba(160,80,90,0.11);}
+  .quote-box .qm{font-family:'Noto Serif TC',serif;font-size:48px;color:var(--rose);opacity:0.3;line-height:0.5;display:block;margin-bottom:13px;}
+  .quote-box p{font-family:'Noto Serif TC',serif;font-size:16.5px;color:var(--ink);max-width:460px;margin:0 auto;line-height:2.1;}
+
+  .price-block{border-radius:24px;padding:36px 26px;text-align:center;position:relative;overflow:hidden;box-shadow:0 18px 44px -18px rgba(74,118,96,0.4);}
+  .price-block::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(208,192,164,0.2),transparent 50%),radial-gradient(circle at 20% 80%,rgba(206,144,160,0.15),transparent 50%);}
+  .price-inner{position:relative;z-index:1;}
+  .price-tag{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.24);border-radius:999px;padding:5px 16px;font-size:12px;font-weight:700;letter-spacing:0.12em;color:white;margin-bottom:7px;}
+  .price-limit{display:inline-block;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.25);border-radius:999px;padding:3px 12px;font-size:11px;font-weight:700;color:#FAE4EA;margin-bottom:12px;margin-left:5px;}
+  .price-block h2{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(17px,3vw,23px);color:white;margin-bottom:10px;}
+  .price-amount{font-family:'Noto Serif TC',serif;font-size:clamp(38px,6vw,54px);font-weight:900;color:#FAE4EA;line-height:1;margin:14px 0 8px;}
+  .price-amount span{font-size:0.5em;vertical-align:top;margin-top:10px;display:inline-block;}
+  .price-cta{display:inline-block;background:white;font-family:'Noto Serif TC',serif;font-weight:700;font-size:14.5px;padding:11px 28px;border-radius:999px;text-decoration:none;transition:transform .2s;box-shadow:0 7px 20px -6px rgba(30,18,24,0.3);}
+  .price-cta:hover{transform:translateY(-2px);}
+  .price-note{margin-top:13px;font-size:12px;color:rgba(255,255,255,0.46);}
+  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+
+  .cta-section{padding:64px 0 96px;}
+  .cta-header{text-align:center;margin-bottom:38px;}
+  .cta-eyebrow{font-size:12px;letter-spacing:0.35em;color:var(--rose);font-weight:700;margin-bottom:12px;text-transform:uppercase;display:block;}
+  .cta-header h2{font-family:'Noto Serif TC',serif;font-weight:700;font-size:clamp(20px,3.5vw,26px);color:var(--ink);margin-bottom:11px;}
+  .cta-header p{color:var(--ink-dim);font-size:14.5px;max-width:440px;margin:0 auto;}
+  .cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px;}
+  .cta-opt{background:var(--card-bg);border:1px solid var(--card-border);border-radius:18px;padding:22px 20px;text-align:center;box-shadow:0 5px 18px -12px rgba(160,80,90,0.11);transition:transform .3s;}
+  .cta-opt:hover{transform:translateY(-3px);}
+  .cta-opt .icon{font-size:24px;display:block;margin-bottom:9px;}
+  .cta-opt h3{font-family:'Noto Serif TC',serif;font-size:15px;color:var(--ink);margin-bottom:8px;}
+  .cta-opt p{font-size:12.5px;color:var(--ink-dim);margin-bottom:14px;line-height:1.8;}
+  .line-btn{display:inline-flex;align-items:center;gap:5px;padding:7px 18px;background:linear-gradient(135deg,var(--rose),var(--plum));color:white;font-weight:700;border-radius:999px;font-size:13px;text-decoration:none;transition:opacity .2s;}
+  .line-btn:hover{opacity:0.85;}
+  .cta-note{text-align:center;background:rgba(160,80,90,0.07);border:1px solid rgba(160,80,90,0.14);border-radius:13px;padding:18px 22px;color:var(--ink-dim);font-size:13.5px;}
+
+  footer{text-align:center;padding:36px 24px 54px;font-size:12px;color:rgba(160,80,90,0.32);letter-spacing:0.08em;}
+
+  @media(max-width:600px){
+    .hero{padding:74px 20px 58px;}
+    .ziwei-grid,.price-grid,.cta-grid{grid-template-columns:1fr;}
+    .situation,.oracle-card,.compat-row{padding:18px 14px;}
+    .price-block{padding:32px 20px;}
+  }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<script>
+  const floaties=[
+    {top:'6%',left:'3%',size:16,d:'7s',e:'🌙'},
+    {top:'28%',left:'92%',size:13,d:'9s',e:'✨'},
+    {top:'58%',left:'2%',size:15,d:'8s',e:'🌸'},
+    {top:'80%',left:'91%',size:13,d:'6s',e:'💧'},
+  ];
+  document.addEventListener('DOMContentLoaded',()=>{
+    floaties.forEach((f,i)=>{
+      const el=document.createElement('div');el.className='floaty';
+      el.style.cssText=`top:${f.top};left:${f.left};font-size:${f.size}px;--d:${f.d};animation-delay:${i*1.8}s`;
+      el.textContent=f.e;document.body.appendChild(el);
+    });
+  });
+</script>
+
+<header class="hero">
+  <svg class="hero-deco" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" fill="none" stroke="#A0505A" stroke-width="1.2"/>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#C2A46A" stroke-width="0.8" stroke-dasharray="4 6"/>
+    <circle cx="100" cy="100" r="60" fill="none" stroke="#6C9882" stroke-width="1"/>
+    <circle cx="100" cy="100" r="42" fill="none" stroke="#A0505A" stroke-width="0.6" stroke-dasharray="2 5"/>
+    <circle cx="100" cy="100" r="24" fill="none" stroke="#C2A46A" stroke-width="0.8"/>
+    <!-- 牛角 -->
+    <path d="M86,72 Q70,58 66,72 Q64,86 78,88 Q86,88 88,80" fill="none" stroke="#A0505A" stroke-width="1.1" opacity="0.5"/>
+    <path d="M114,72 Q130,58 134,72 Q136,86 122,88 Q114,88 112,80" fill="none" stroke="#6C9882" stroke-width="1.1" opacity="0.5"/>
+    <!-- 半明半暗的月 -->
+    <path d="M100,108 A20,20 0 1,0 100,148 A14,20 0 1,1 100,108Z" fill="none" stroke="#DCC896" stroke-width="1" opacity="0.5"/>
+  </svg>
+  <div class="hero-content reveal">
+    <div class="month-badge">🎄 December 2026</div>
+    <div class="eyebrow">December Rune × ZiWei Reading · 2026</div>
+    <h1>♉ 金牛座</h1>
+    <div class="sub">12月感情運勢｜盧恩符文 × 紫微斗數解析</div>
+    <div class="rose-line"></div>
+    <p class="lede">金牛座，這個12月，聖誕節其實有人想陪你過——只是你的標準，可能比眼前的緣分還高。Gebo 說互相給予，Fehu 逆位說資源在流失，Jera 說時間會給答案，擎羊說你的要求會讓關係帶刺。追你的人有，缺的是你願不願意放低一點。</p>
+    <div class="scroll-hint">往下看，牌說了什麼
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A0505A" stroke-width="1.8"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section id="keynote">
+    <div class="core-banner reveal">
+      <span class="b-icon">🎄</span>
+      <h3>這個月的核心：有人想陪你，是你的標準在把人擋在外面</h3>
+      <p>追你的人不是沒有，聖誕節前後，身邊其實有人願意靠近、願意花時間陪你。但金牛座對感情要求高、看得細，總覺得「還差一點」，於是一個一個婉拒，最後落得自己一個人走。這個月的關鍵，不在於有沒有人，而在於你願不願意讓人走進來。</p>
+    </div>
+  </section>
+
+  <section id="think">
+    <div class="think-banner reveal">
+      <span class="tb-icon">🕯️</span>
+      <h3>眼光不用降低，但「挑剔」要分清楚是保護，還是封閉</h3>
+      <p>擎羊是帶刺的星，它放大你的挑剔，也讓你對另一半的小毛病特別敏感，容易為小事起爭執。Jera 說緣分要靠時間長出來，不是第一眼就完美。給對方一點時間，你看到的人會不一樣。</p>
+      <div class="think-note">🎄 Gebo：願意收下別人的好，才換得到陪伴</div>
+    </div>
+  </section>
+
+  <section id="rune-cards">
+    <h2 class="section-title">盧恩牌陣解析</h2>
+    <p class="section-sub">三張牌說的，是「願意收下的禮物」、「正在流失的機會」和「時間的答案」。</p>
+    <div class="divider"></div>
+    <div class="card-grid">
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-rose">ᚷ</div>
+          <div>
+            <div class="card-name">Gebo 禮物・有來有往才叫陪伴</div>
+            <span class="card-tag">盧恩・正位・主牌</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Gebo 是禮物與互惠的符文，感情上代表「給予與接受要平衡」。這個月有人願意為你付出時間、心意，甚至陪你過聖誕。但金牛座常常只習慣「付出」或「挑選」，卻不太習慣「好好收下」。這張牌說，願意接受別人的好意，本身就是關係的開始。只是有一種收下的方式，會讓對方更靠近，也有一種會把人推遠，差別在於……
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-plum">ᚠ</div>
+          <div>
+            <div class="card-name">Fehu 逆位・好條件正在被你放掉</div>
+            <span class="card-tag">盧恩・逆位</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Fehu 逆位是資源流失、錯過、不珍惜。它直白地說：你手上其實有選擇，卻因為一再挑剔，讓機會悄悄溜走。這不是要你隨便，而是提醒你，那個「很好、只是不夠完美」的人，可能正是這個月最適合你的人。哪一種「不夠完美」可以放過，哪一種千萬不能放，你要先分清楚……
+        </div>
+      </article>
+
+      <article class="oracle-card reveal card-fade">
+        <div class="card-top">
+          <div class="card-glyph g-rose">ᛃ</div>
+          <div>
+            <div class="card-name">Jera 收成・時間會給你答案</div>
+            <span class="card-tag">盧恩・正位</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Jera 是收穫的循環，說的是緣分需要時間生長。你看到的那個人，今天的樣子不是全部，給三次見面、三次相處，他的樣子會完全不同。這個月，有一個很簡單的小測試，可以幫你判斷這個人值不值得多給一點時間，那就是……
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="ziwei">
+    <h2 class="section-title">紫微斗數牌卡解析</h2>
+    <p class="section-sub">擎羊 × 地支寅，帶刺的標準與啟動的緣分。</p>
+    <div class="divider"></div>
+    <div class="ziwei-box reveal">
+      <div class="ziwei-header">
+        <div class="ziwei-badge">✦ 紫微斗數・感情星曜解析</div>
+        <h3>帶刺的標準・容易吵，也容易錯過</h3>
+      </div>
+      <div class="ziwei-grid">
+        <div class="ziwei-card">
+          <span class="zc-star">擎羊</span>
+          <h4>擎羊・要求高，嘴也利</h4>
+          <p>擎羊是尖銳、剛硬的星，說話直、要求高、不輕易讓步。這個月你對另一半的標準特別高，一個小細節就能讓你不開心，容易為了小事吵起來，吵完又覺得自己更孤單。</p>
+        </div>
+        <div class="ziwei-card">
+          <span class="zc-star">地支寅</span>
+          <h4>寅・啟動與主動靠近</h4>
+          <p>寅在地支中是起頭、行動的力量，代表新的緣分正在啟動，有人會主動走向你。只要你不把門關得太緊，這個月的聖誕行程，是真的有機會不再一個人。</p>
+        </div>
+      </div>
+      <div class="ziwei-combo">
+        <strong>擎羊 + 地支寅 + Gebo + Fehu逆位 + Jera 說的是：</strong>緣分已經啟動、有人在靠近，但你的標準像一道刺，會讓人進退兩難。<strong>只是「哪些標準可以鬆、哪些不能退」，有一條很清楚的界線……</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="hook">
+    <h2 class="section-title">這個月你可能這樣想過</h2>
+    <p class="section-sub">想要人陪，又總覺得「差一點」——你有嗎？</p>
+    <div class="divider"></div>
+    <div class="hook-box reveal">
+      <h3>🎄 想有人陪，又放不下的那些事</h3>
+      <div class="hook-list">
+
+        <div class="hook-item">
+          <div class="hq">「追我的人是有，可是我就是沒感覺，是我太挑嗎？」</div>
+          <div class="ha">Fehu 逆位說，你可能把「沒感覺」和「還沒熟」搞混了。這兩者的差別，有一個簡單的分辨方法，那就是……</div>
+        </div>
+
+        <div class="hook-item">
+          <div class="hq">「為什麼我們一在一起，就常為小事吵起來？」</div>
+          <div class="ha">擎羊說吵架的真正原因，往往不是那件小事，而是你心裡有一個沒說出口的期待。這個期待是……</div>
+        </div>
+
+        <div class="hook-item hook-item-last">
+          <div class="hq">「聖誕節，我還是一個人嗎？」</div>
+          <div class="ha">Gebo 說有人願意陪，Jera 說時間點很重要，而這個人可能就出現在你最不期待的那一天</div>
+        </div>
+
+      </div>
+      <div class="hook-cta">
+        <div class="hook-cta-note">這個月的牌說到了一半——另一半，要來問才知道。</div>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊麵包學長看完整解析</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="situations">
+    <h2 class="section-title">你的12月</h2>
+    <p class="section-sub">找到你的狀態，看看牌說了什麼——有些答案，問了才有。</p>
+    <div class="divider"></div>
+    <div class="situation-list">
+
+      <div class="situation s1 reveal">
+        <span class="sit-tag">✦ 單身・有人追卻沒感覺</span>
+        <h3>不是沒人，是你的篩子太細</h3>
+        <p>單身的金牛座，這個月身邊有人主動靠近，Gebo 說這份心意是真的。但 Fehu 逆位提醒你，你正一個一個把人過濾掉。聖誕節前，先給其中一個人一次「不評分」的相處機會。</p>
+        <div class="rose-tag">「他人不錯，可是少了一點什麼，我說不上來。」</div>
+        <p>那個「少了一點什麼」，有時是真的不合，有時只是還沒熟。判斷的方法是……</p>
+      </div>
+
+      <div class="situation s2 reveal situation-fade">
+        <span class="sit-tag">🌸 曖昧中・怕又不對</span>
+        <h3>曖昧的人你看得太仔細，反而看不見心意</h3>
+        <p>曖昧中的金牛座，擎羊讓你對對方的小缺點特別敏感，一句話、一個回覆時間，就能讓你心裡扣分。Jera 要你把觀察的時間拉長，再下判斷。不過有一種「不能忍」的缺點，是你要先確認的，那就是……</p>
+      </div>
+
+      <div class="situation s3 reveal situation-fade">
+        <span class="sit-tag">🌙 穩定交往・常為小事吵</span>
+        <h3>吵架的背後，是你沒說出口的那句話</h3>
+        <p>有伴侶的金牛座，這個月擎羊讓火藥味特別重，一點小事就能吵起來，吵完你更孤單。Gebo 提醒你，感情是互相給予，不是單向要求。有一句話，只要在吵之前先說出口，局面會完全不同，那句話是……</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="compat">
+    <h2 class="section-title">12月金牛座感情星座配對</h2>
+    <p class="section-sub">誰最能陪你過這個冬天？誰會讓你更孤單？</p>
+    <div class="divider"></div>
+
+    <div class="compat-section reveal">
+      <div class="compat-title good">✦ 這個月最合拍的組合</div>
+      <div class="compat-grid">
+        <div class="compat-row">
+          <div class="compat-rank rank-good">1</div>
+          <div class="compat-sign sign-good">♋</div>
+          <div class="compat-info">
+            <h4>巨蟹座・第一名</h4>
+            <p>溫柔、顧家，懂得你嘴硬背後的不安。你挑剔時他不硬碰硬，反而用體貼把你的刺磨軟，是這個聖誕最能陪你的人。</p>
+          </div>
+        </div>
+        <div class="compat-row">
+          <div class="compat-rank rank-good">2</div>
+          <div class="compat-sign sign-good">♍</div>
+          <div class="compat-info">
+            <h4>處女座・第二名</h4>
+            <p>同為土象，懂品質、懂細節，你的高標準他不但理解，還能對上。你們不用互相說服，就能有共同的生活節奏。</p>
+          </div>
+        </div>
+        <div class="compat-row">
+          <div class="compat-rank rank-good">3</div>
+          <div class="compat-sign sign-good">♓</div>
+          <div class="compat-info">
+            <h4>雙魚座・第三名</h4>
+            <p>感性、包容，會把你的挑剔當作對感情的認真。他給你的柔軟，剛好補上擎羊留下的尖銳。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="compat-section reveal">
+      <div class="compat-title warn">⚠️ 這個月容易讓你更孤立的組合</div>
+      <div class="compat-grid">
+        <div class="compat-row">
+          <div class="compat-rank rank-warn">1</div>
+          <div class="compat-sign sign-warn">♉</div>
+          <div class="compat-info">
+            <h4>金牛座・第一名</h4>
+            <p>兩個都固執、都挑剔，誰也不讓誰。擎羊遇擎羊，小事變大事，最後兩個人都覺得自己才是被委屈的那個。</p>
+          </div>
+        </div>
+        <div class="compat-row">
+          <div class="compat-rank rank-warn">2</div>
+          <div class="compat-sign sign-warn">♌</div>
+          <div class="compat-info">
+            <h4>獅子座・第二名</h4>
+            <p>愛面子、要被捧著，和你的高標準撞在一起，容易變成誰要先低頭的拉鋸戰。</p>
+          </div>
+        </div>
+        <div class="compat-row">
+          <div class="compat-rank rank-warn">3</div>
+          <div class="compat-sign sign-warn">♒</div>
+          <div class="compat-info">
+            <h4>水瓶座・第三名</h4>
+            <p>抽離、愛自由，不照你期待的方式表達愛，讓你更覺得孤立，也更容易提高要求。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="quote-box reveal">
+      <span class="qm">"</span>
+      <p>金牛座，Gebo 說願意收下別人的好，Fehu 逆位說別讓機會溜走，Jera 說給時間一個答案，擎羊說你的刺要收一收——這個12月，標準留給原則，把門留給緣分。</p>
+    </div>
+  </section>
+
+  <section id="price" style="padding:60px 0 0;position:relative;z-index:1;">
+    <div class="container">
+      <div class="price-grid reveal" style="grid-template-columns:1fr;max-width:380px;margin:0 auto;">
+
+        <div class="price-block" style="background:linear-gradient(135deg,#2A0F14,var(--rose));">
+          <div class="price-inner">
+            <div class="price-tag">✦ 初次體驗限定</div>
+            <div class="price-limit">⚠️ 名額有限</div>
+            <h2>麵包學長<br>初次檢測</h2>
+            <div class="price-amount"><span>NT$</span>199</div>
+            <p style="font-size:13px;color:rgba(255,255,255,0.84);margin:0 auto 8px;max-width:240px;">這個月牌說了一半——哪些標準可以放、聖誕節誰會出現，初次檢測幫你把後半段找出來。</p>
+            <p style="font-size:11.5px;color:rgba(248,226,228,0.7);margin:0 auto 18px;max-width:240px;">＊初次檢測為快速能量解析，不含流年運勢預測</p>
+            <a class="price-cta" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener" style="color:var(--rose);">留言「199」報名</a>
+            <div class="price-note">LINE @423hhxdn・額滿為止</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-header reveal">
+      <span class="cta-eyebrow">✦ 後半段的答案在這裡</span>
+      <h2>牌說到了一半，剩下的要來問</h2>
+      <p>你的標準該放哪、聖誕節誰會陪你——完整的答案等你來拿。</p>
+    </div>
+    <div class="cta-grid reveal">
+      <div class="cta-opt">
+        <span class="icon">💞</span>
+        <h3>曖昧中，對方對自己的想法？</h3>
+        <p>他對你好，是真心，還是習慣性撩？再猜下去，累的只有你。<br><b style="color:var(--rose);">留言「曖昧」，牌直接給你答案</b></p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">🔍</span>
+        <h3>我男友最近在幹嘛？</h3>
+        <p>他突然變很忙，是真的忙，還是心不在你這？直覺不會騙人，牌也不會。<br><b style="color:var(--rose);">留言「男友」，先聽答案再決定</b></p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">🔮</span>
+        <h3>2027 流年運勢・特價 NT$1400</h3>
+        <p>別等感情、事業都出事才後悔。2027 哪個月該衝、哪個月該躲，一次看清。事業・桃花・全年避雷。<br><b style="color:var(--rose);">留言「流年」，限量預約</b></p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">💍</span>
+        <h3>我老公心還定嗎？</h3>
+        <p>你不是想吵架，你是想確定他還在不在。人睡在身邊，心卻不一定在。<br><b style="color:var(--rose);">留言「老公」，看清楚再決定</b></p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+    </div>
+    <div class="cta-note reveal">
+      📣 冬季集體體驗冥想活動即將登場，特別適合這個月想不想再一個人過冬、想把心打開一點的金牛座，名額有限，歡迎私訊詢問。
+    </div>
+  </div>
+</section>
+
+<footer>♈ Taurus Love Reading · Rune × ZiWei · December 2026</footer>
+
+<script>
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting) e.target.style.animationPlayState='running';});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
